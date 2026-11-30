@@ -8,10 +8,7 @@ public:
         this->n=n;
         this->discount=discount;
         for(int i=0;i<products.size();i++){
-            int id=products[i];
-            int price=prices[i];
-
-            mp[id]=price;
+            mp[products[i]]=prices[i];
         }
     }
     
