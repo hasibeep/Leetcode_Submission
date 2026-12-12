@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/hasibeep/Leetcode_Submission/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0040-combination-sum-ii](https://github.com/hasibeep/Leetcode_Submission/tree/master/0040-combination-sum-ii) |
+| [0063-unique-paths-ii](https://github.com/hasibeep/Leetcode_Submission/tree/master/0063-unique-paths-ii) |
 | [0078-subsets](https://github.com/hasibeep/Leetcode_Submission/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/hasibeep/Leetcode_Submission/tree/master/0090-subsets-ii) |
 | [0152-maximum-product-subarray](https://github.com/hasibeep/Leetcode_Submission/tree/master/0152-maximum-product-subarray) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0063-unique-paths-ii](https://github.com/hasibeep/Leetcode_Submission/tree/master/0063-unique-paths-ii) |
 | [0835-image-overlap](https://github.com/hasibeep/Leetcode_Submission/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/hasibeep/Leetcode_Submission/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/hasibeep/Leetcode_Submission/tree/master/1267-count-servers-that-communicate) |
@@ -367,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/hasibeep/Leetcode_Submission/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/hasibeep/Leetcode_Submission/tree/master/0032-longest-valid-parentheses) |
 | [0062-unique-paths](https://github.com/hasibeep/Leetcode_Submission/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/hasibeep/Leetcode_Submission/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/hasibeep/Leetcode_Submission/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/hasibeep/Leetcode_Submission/tree/master/0115-distinct-subsequences) |
 | [0152-maximum-product-subarray](https://github.com/hasibeep/Leetcode_Submission/tree/master/0152-maximum-product-subarray) |
