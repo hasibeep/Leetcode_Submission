@@ -2,29 +2,28 @@ class Solution {
 public:
     int longestSubarray(vector<int>& nums) {
         int n = nums.size();
-        int ans = 1;
-        int pre = 0;
-        int l = 0;
-
-        while (l < n) {
-            int r = l;
-            while (r + 1 < n && nums[r] <= nums[r + 1]) {
-                ++r;
+        int result=1;
+        int prevlen=0;
+        int i=0;
+        while(i<n){
+            int j=i;
+            while(j+1<n && nums[j]<=nums[j+1]){
+                j++;
             }
+            int len=j-i+1;
+            result=max(result,min(n,len+1));
 
-            int len = r - l + 1;
-            // Extend current segment by 1 if possible
-            ans = max(ans, min(n, len + 1));
-
-            // Check if previous and current segments can be merged by replacing one boundary element
-            if (l > 0 && (pre == 1 || len == 1 || nums[l - 2] <= nums[l] || nums[l - 1] <= nums[l + 1])) {
-                ans = max(ans, pre + len);
+            if(i-2>=0) {
+                bool changeleft=(nums[i-2]<=nums[i]);
+                bool changeright=(i+1<n)&&(nums[i-1]<=nums[i+1]);
+                
+                if(changeleft || changeright){
+                    result=max(result,prevlen+len);
+                }
             }
-
-            pre = len;
-            l = r + 1;
+            prevlen=len;
+            i=j+1;
         }
-
-        return ans;
+        return result;
     }
 };
