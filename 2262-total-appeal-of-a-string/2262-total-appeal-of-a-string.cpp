@@ -2,23 +2,19 @@
 class Solution {
 public:
     long long appealSum(string s) {
-        int n = s.size();
+        int n=s.size();
+        vector<int>last(26,-1);
+        long long ans=0;
+        for(int i=0;i<n;i++){
+            int ch=s[i]-'a';
 
-        vector<int> last(26, -1);
+            int left=i-last[ch];
+            int right=n-i;
 
-        long long dp = 0;
-        long long ans = 0;
-
-        for(int i = 0; i < n; i++) {
-            int ch = s[i] - 'a';
-
-            dp += i - last[ch];
-
-            last[ch] = i;
-
-            ans += dp;
+            ans+=1LL*left*right;
+            last[ch]=i;
         }
-
         return ans;
+
     }
 };
