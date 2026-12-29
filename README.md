@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/hasibeep/Leetcode_Submission/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/hasibeep/Leetcode_Submission/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/hasibeep/Leetcode_Submission/tree/master/0503-next-greater-element-ii) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/hasibeep/Leetcode_Submission/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0735-asteroid-collision](https://github.com/hasibeep/Leetcode_Submission/tree/master/0735-asteroid-collision) |
 | [0746-min-cost-climbing-stairs](https://github.com/hasibeep/Leetcode_Submission/tree/master/0746-min-cost-climbing-stairs) |
 | [0835-image-overlap](https://github.com/hasibeep/Leetcode_Submission/tree/master/0835-image-overlap) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/hasibeep/Leetcode_Submission/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0135-candy](https://github.com/hasibeep/Leetcode_Submission/tree/master/0135-candy) |
 | [0678-valid-parenthesis-string](https://github.com/hasibeep/Leetcode_Submission/tree/master/0678-valid-parenthesis-string) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/hasibeep/Leetcode_Submission/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/hasibeep/Leetcode_Submission/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/hasibeep/Leetcode_Submission/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/hasibeep/Leetcode_Submission/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
@@ -426,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/hasibeep/Leetcode_Submission/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/hasibeep/Leetcode_Submission/tree/master/0198-house-robber) |
 | [0678-valid-parenthesis-string](https://github.com/hasibeep/Leetcode_Submission/tree/master/0678-valid-parenthesis-string) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/hasibeep/Leetcode_Submission/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0746-min-cost-climbing-stairs](https://github.com/hasibeep/Leetcode_Submission/tree/master/0746-min-cost-climbing-stairs) |
 | [0907-sum-of-subarray-minimums](https://github.com/hasibeep/Leetcode_Submission/tree/master/0907-sum-of-subarray-minimums) |
 | [0931-minimum-falling-path-sum](https://github.com/hasibeep/Leetcode_Submission/tree/master/0931-minimum-falling-path-sum) |
