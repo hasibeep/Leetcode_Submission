@@ -5,12 +5,11 @@ public:
         for(int i=0;i<arr.size();i++){
             mp[arr[i]]++;
         }
-        int count=0;
 
         for(int i=0;i<arr.size();i++){
-           if(mp[arr[i]]==1) count++;
+           if(mp[arr[i]]==1) k--;
 
-           if(count==k) return arr[i];
+           if(k==0) return arr[i];
         }
         return "";
 
